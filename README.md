@@ -7,7 +7,7 @@ I build small AI-powered prototypes and project-matching experiments.
 
 This GitHub account is focused on lightweight, public-facing projects around AI agents, idea discovery, and human-AI collaboration.
 
-## Current Project
+## Current Focus
 
 ### AI Project Market Beta
 
